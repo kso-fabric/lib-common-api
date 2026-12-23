@@ -22,8 +22,9 @@ mappers and utility methods.
 |---|---|
 | `Identifiable<ID>` | Represents an object with a unique identifier. |
 | `Named` | Represents an object with a name. |
-| `Timestamped<T>` | Provides creation and modification timestamps. |
+| `StorageDirectoryAware` | Represents an entity associated with a dedicated Fabric Storage directory.|
 | `ListDTO<T>` | Represents a paginated API response. |
+| `Timestamped<T>` | Provides creation and modification timestamps. |
 | `CreateRequest` | Marker interface for resource creation requests. |
 | `UpdateRequest` | Marker interface for resource update requests. |
 
